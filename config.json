@@ -10,7 +10,32 @@
   "ui": {
     "default_theme": "xmas",
     "force_default": false,
-    "themes": [],
+    "themes": [
+      {
+        "id": "default",
+        "enabled": true
+      },
+      {
+        "id": "deep",
+        "enabled": true
+      },
+      {
+        "id": "slate",
+        "enabled": true
+      },
+      {
+        "id": "classic",
+        "enabled": true
+      },
+      {
+        "id": "glass",
+        "enabled": true
+      },
+      {
+        "id": "xmas",
+        "enabled": true
+      }
+    ],
     "promo": {
       "enabled": true,
       "id": "xmas-2026",
