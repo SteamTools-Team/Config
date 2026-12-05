@@ -6,5 +6,37 @@
   "githuburl": "https://github.com/SteamTools-Team",
   "creditpseudo": "Ayka (skill.md)",
   "gamesjsonurl": "https://generator.ryuu.lol/files/games.json",
-  "manifestapiurl": "https://generator.ryuu.lol/secure_download"
+  "manifestapiurl": "https://generator.ryuu.lol/secure_download",
+  "ui": {
+    "default_theme": "xmas",
+    "force_default": false,
+    "themes": [],
+    "promo": {
+      "enabled": true,
+      "id": "xmas-2026",
+      "from": "2026-12-01",
+      "until": "2027-01-06",
+      "kicker": "Merry Christmas!",
+      "title": "-25%",
+      "text": "on the entire shop",
+      "code_label": "with the code",
+      "code": "xmas",
+      "copy_label": "Copy",
+      "copied_label": "Copied!",
+      "button": "Go to the shop",
+      "button_title": "Christmas offer",
+      "url": "https://shop.steamtools.app"
+    },
+    "announcement": {
+      "enabled": true,
+      "id": "xmas-2026",
+      "style": "promo",
+      "text": "-25% on the entire shop with the code xmas",
+      "link": "https://shop.steamtools.app",
+      "link_text": "Open the shop",
+      "dismissible": true,
+      "from": "2026-12-01",
+      "until": "2027-01-06"
+    }
+  }
 }
