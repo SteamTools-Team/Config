@@ -53,7 +53,7 @@
       "url": "https://shop.steamtools.app"
     },
     "announcement": {
-      "enabled": true,
+      "enabled": false,
       "id": "xmas-2026",
       "style": "promo",
       "text": "-25% on the entire shop with the code xmas",
