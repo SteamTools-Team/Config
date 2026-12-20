@@ -9,31 +9,11 @@
   "gamesjsonurl": "https://generator.ryuu.lol/files/games.json",
   "manifestapiurl": "https://generator.ryuu.lol/secure_download",
   "ui": {
-    "default_theme": "xmas",
+    "default_theme": "default",
     "force_default": false,
     "themes": [
       {
         "id": "default",
-        "enabled": true
-      },
-      {
-        "id": "deep",
-        "enabled": true
-      },
-      {
-        "id": "slate",
-        "enabled": true
-      },
-      {
-        "id": "classic",
-        "enabled": true
-      },
-      {
-        "id": "glass",
-        "enabled": true
-      },
-      {
-        "id": "xmas",
         "enabled": true
       }
     ],
